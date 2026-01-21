@@ -18,7 +18,9 @@ This small project takes a raw recording request text, cleans it with an OpenAI 
 Given the {text} clean the text and extract the information into a structured JSON format. If the county name is in short form make a wise guess and always return me the full city name . You can consider state for this. Also provide me real_amount_text derived from Amount field.
 ```
 Output from the model:
+
 ![alt text](image.png)
+
 As you can see above we get clean text in JSON format. It returns county name in full form by making wise guess taking the state name into account. I have also added real_amount_text derived from the Amount field for further sanity check.
 ## Handling 'S. Clara'
 The prompt asks the model to expand short county names by taking the state name into the account. Example: `S. Clara` is returned as `Santa Clara`. That value is then matched against `counties.json`.
